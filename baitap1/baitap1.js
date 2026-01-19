@@ -34,7 +34,7 @@ function hasProductOverPrice(productList, threshold = 30) {
     return productList.some((product) => product.price > threshold);
 }
 
-// Câu 6: kiểm tra xem tất cả sản phẩm thuộc danh mục \"Accessories\" có đang được bán (isAvailable === true) không
+// Câu 6: kiểm tra xem tất cả sản phẩm thuộc danh mục
 function allAccessoriesAvailable(productList) {
     const accessories = productList.filter((product) => product.category === "Accessories");
     if (accessories.length === 0) {
